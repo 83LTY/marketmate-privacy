@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarketMate — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f8faf9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 { margin-top: 0; color: var(--accent); font-size: 1.85rem; }
+    h2 { margin-top: 28px; font-size: 1.15rem; color: var(--text); }
+    p, li { color: var(--muted); }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; color: var(--text); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MarketMate Privacy Policy</h1>
+    <p class="meta"><strong>Effective Date:</strong> December 2026 &nbsp;•&nbsp; <strong>App:</strong> MarketMate (<code>com.marketmate.marketmate</code>)</p>
+
+    <p>
+      MarketMate is an offline-first financial tracking companion for independent market stallholders.
+      Your privacy is fundamental to how MarketMate is built: <strong>we do not operate cloud servers that store your business records, we do not require a MarketMate account, and we never sell or share your stall data or backup credentials.</strong>
+    </p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>
+      All markets, sales, refunds, stall expenses, products, stall stock counts, end-of-day cash/card reconciliations, and preferences are stored strictly in a local SQLite database on your Android device. MarketMate developers cannot view or access this data.
+    </p>
+
+    <h2>2. Optional Local Backups &amp; Exports</h2>
+    <p>
+      You may export a local <code>.json</code> backup or <code>.csv</code> accountant report at any time. These files are created on your device and shared only to the destination you explicitly select via the Android Share Sheet.
+    </p>
+
+    <h2>3. Optional Encrypted Cloud Backup (Microsoft OneDrive &amp; Google Drive)</h2>
+    <p>
+      MarketMate Pro users may optionally connect their personal <strong>Microsoft OneDrive</strong> or <strong>Google Drive</strong> account to store encrypted backups:
+    </p>
+    <ul>
+      <li><strong>Client-Side Encryption:</strong> Backup files are compressed and encrypted on your device using AES-256-GCM with your chosen passphrase before leaving your phone.</li>
+      <li><strong>Least-Privilege Access:</strong> MarketMate requests only isolated app-folder permissions (<code>Files.ReadWrite.AppFolder</code> on Microsoft OneDrive and <code>drive.appdata</code> on Google Drive) plus basic account email display. MarketMate cannot read, modify, or delete any other files in your OneDrive or Google Drive.</li>
+      <li><strong>Secure Tokens:</strong> OAuth tokens are stored encrypted in Android Keystore. MarketMate never sees or stores your Microsoft or Google password. You can disconnect either service at any time in Settings.</li>
+    </ul>
+
+    <h2>4. Advertising &amp; Consent (Free Tier)</h2>
+    <p>
+      The free version of MarketMate displays advertisements served by <strong>Google AdMob</strong>.
+      Where required by law (such as the EEA, UK, and applicable regions), MarketMate uses Google's
+      <strong>User Messaging Platform (UMP)</strong> to request your consent before loading ads and to let you update or decline personalised advertising at any time under <em>Settings → Privacy &amp; Ad Consent</em>.
+      AdMob may collect device identifiers and diagnostic signals in accordance with Google's Privacy Policy, but MarketMate <strong>never</strong> shares your sales records, product lists, expenses, or cloud backup credentials with AdMob. MarketMate Pro removes all advertising.
+    </p>
+
+    <h2>5. Google Play Billing</h2>
+    <p>
+      Optional MarketMate Pro subscriptions and lifetime unlocks are processed entirely by Google Play Billing. MarketMate does not collect or store your payment card details.
+    </p>
+
+    <h2>5. Data Deletion</h2>
+    <p>
+      Because all primary business records live on your device, you can delete individual markets or uninstall MarketMate to remove all local data permanently. You may also disconnect OneDrive or Google Drive in Settings and revoke app access from your Microsoft or Google account security settings at any time.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      MarketMate is a business financial utility not directed to children under 13, and does not knowingly collect personal information from children.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact the developer at:
+      <strong>ajbelt86@gmail.com</strong>
+    </p>
+  </main>
+</body>
+</html>
